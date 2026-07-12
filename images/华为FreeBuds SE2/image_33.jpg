@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="130px" height="130px" viewBox="0 0 130 130" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ULC-PC-手势-1</title>
+    <defs>
+        <radialGradient cx="100%" cy="50%" fx="100%" fy="50%" r="93.0974194%" gradientTransform="translate(1.000000,0.500000),scale(1.000000,0.740443),rotate(180.000000),translate(-1.000000,-0.500000)" id="radialGradient-1">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#5189C6" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#5189C6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#5189C6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#5189C6" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="手势操作" transform="translate(-960.000000, -180.000000)">
+            <g id="ULC-PC-手势-1" transform="translate(960.000000, 180.000000)">
+                <rect id="矩形" x="0" y="0" width="130" height="130"></rect>
+                <ellipse id="椭圆形备份-2" fill="url(#radialGradient-1)" fill-rule="nonzero" cx="65" cy="63.6636364" rx="30.1090909" ry="40.6636364"></ellipse>
+                <ellipse id="椭圆形" stroke="url(#linearGradient-2)" stroke-width="7" fill-rule="nonzero" cx="65" cy="65" rx="42.5" ry="59.5"></ellipse>
+                <path d="M53,74 C55.2927742,80.5470556 59.8065748,85 65,85 M76,77 C77.8748507,73.5910743 79,69.230764 79,64.4787256 C79,60.1983152 78.0871044,56.2357354 76.535702,53 M65,45 C59.0166184,45 53.9214905,50.8355988 52,59" id="形状" stroke="url(#linearGradient-3)" stroke-width="7" fill-rule="nonzero"></path>
+                <path d="M42.8008168,41 C38.5467575,47.533977 36,55.8442835 36,64.891271 C36,76.0209655 39.8543053,86.0357547 46,93 M65,104 C72.6518835,104 79.6115892,100.014516 84.7939454,93.5029165 C90.4588469,86.3850017 94,76.2486413 94,65 M83,35 C78.1696822,29.3913607 71.8790021,26 65,26" id="形状" stroke="url(#linearGradient-4)" stroke-width="7" fill-rule="nonzero"></path>
+                <circle id="椭圆形" stroke="#F3F3F3" stroke-width="7.22222222" fill="#98C3FF" cx="106.444444" cy="43" r="10.8333333"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

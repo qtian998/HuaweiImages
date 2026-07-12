@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="130px" height="130px" viewBox="0 0 130 130" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ULC-PC-快捷连接-1</title>
+    <defs>
+        <radialGradient cx="100%" cy="50%" fx="100%" fy="50%" r="93.0974194%" id="radialGradient-1">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#5189C6" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="100%" cy="43.6251123%" fx="100%" fy="43.6251123%" r="100.20299%" id="radialGradient-2">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.518876509" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#98C3FF" offset="0%"></stop>
+            <stop stop-color="#5189C6" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="手动配对" transform="translate(-1060.000000, -180.000000)">
+            <g id="ULC-PC-快捷连接-1" transform="translate(1060.000000, 180.000000)">
+                <rect id="矩形" x="0" y="0" width="130" height="130"></rect>
+                <g id="编组-5" transform="translate(13.493169, 10.666667)">
+                    <circle id="椭圆形备份-2" fill="url(#radialGradient-1)" fill-rule="nonzero" cx="52.8796357" cy="51.7324185" r="33.7152659"></circle>
+                    <circle id="椭圆形备份-2" fill="url(#radialGradient-2)" fill-rule="nonzero" transform="translate(52.879636, 51.732419) rotate(-180.000000) translate(-52.879636, -51.732419) " cx="52.8796357" cy="51.7324185" r="19.9794168"></circle>
+                    <circle id="椭圆形" stroke="url(#linearGradient-3)" stroke-width="7" fill-rule="nonzero" cx="53.0826285" cy="52" r="48.5"></circle>
+                    <circle id="椭圆形" stroke="#F3F3F3" stroke-width="7.22222222" fill="#98C3FF" cx="14.7169811" cy="77.5770982" r="11.10587"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

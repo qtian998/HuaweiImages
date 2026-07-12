@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="126px" height="112px" viewBox="0 0 126 112" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ULC-PC-更多功能-1</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="更多功能" transform="translate(-385.000000, -352.000000)">
+            <g id="ULC-PC-更多功能-1" transform="translate(385.000000, 352.000000)">
+                <g id="组_34273" transform="translate(23.000000, 14.000000)">
+                    <circle id="椭圆_27" fill="#F7F7F7" fill-rule="nonzero" opacity="0" cx="39.971" cy="44.364" r="39.971"></circle>
+                    <g id="椭圆_30" transform="translate(0.000000, 0.000000)">
+                        <circle id="椭圆形" fill="#FFFFFF" fill-rule="nonzero" cx="38.653" cy="38.653" r="38.653"></circle>
+                        <circle id="椭圆形" stroke="#000000" stroke-width="5" cx="38.653" cy="38.653" r="36.153"></circle>
+                    </g>
+                    <line x1="66.325" y1="64.721" x2="77.883" y2="77.169" id="直线_6" stroke="#000000" stroke-width="5" stroke-linecap="round"></line>
+                </g>
+                <rect id="矩形_12093" x="0" y="0" width="126" height="112"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

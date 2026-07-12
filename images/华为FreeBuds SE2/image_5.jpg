@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="92" viewBox="0 0 46 92">
+  <g id="组_4" data-name="组 4" transform="translate(-1151 -1108)">
+    <g id="组_2" data-name="组 2">
+      <path id="椭圆_276" d="M23,0A23,23,0,1,1,0,23,23,23,0,0,1,23,0Z" transform="translate(1151 1108)" fill="none" opacity="0.4"/>
+      <g id="组_1" data-name="组 1" transform="translate(246.847 313.107)">
+        <path id="路径_2451" d="M19.617,18.12a1.49,1.49,0,0,1,1.49,1.49v9.534a1.49,1.49,0,0,1-2.979,0V19.61a1.49,1.49,0,0,1,1.489-1.49Z" transform="translate(892.522 815.005) rotate(-45)" fill="#fff"/>
+        <path id="路径_2452" d="M26.385,18.121a1.49,1.49,0,0,1,1.49,1.49v9.534a1.49,1.49,0,0,1-2.979,0V19.611a1.49,1.49,0,0,1,1.489-1.49Z" transform="translate(928.952 782.478) rotate(45)" fill="#fff"/>
+      </g>
+    </g>
+    <g id="组_3" data-name="组 3" transform="translate(0 46)">
+      <path id="椭圆_276-2" data-name="椭圆_276" d="M23,0A23,23,0,1,1,0,23,23,23,0,0,1,23,0Z" transform="translate(1151 1108)" fill="none" opacity="0.4"/>
+      <g id="组_1-2" data-name="组 1" transform="translate(246.847 313.107)">
+        <path id="路径_2451-2" data-name="路径_2451" d="M19.617,18.12a1.49,1.49,0,0,1,1.49,1.49v9.534a1.49,1.49,0,0,1-2.979,0V19.61a1.49,1.49,0,0,1,1.489-1.49Z" transform="translate(892.522 815.005) rotate(-45)" fill="#fff"/>
+        <path id="路径_2452-2" data-name="路径_2452" d="M26.385,18.121a1.49,1.49,0,0,1,1.49,1.49v9.534a1.49,1.49,0,0,1-2.979,0V19.611a1.49,1.49,0,0,1,1.489-1.49Z" transform="translate(928.952 782.478) rotate(45)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

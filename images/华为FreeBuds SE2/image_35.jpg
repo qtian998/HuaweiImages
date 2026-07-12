@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ULC-PC-智慧生活-2</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="智慧生活" transform="translate(-432.000000, -724.000000)">
+            <g id="ULC-PC-智慧生活-2" transform="translate(432.000000, 724.000000)">
+                <rect id="矩形" x="0" y="0" width="20" height="20"></rect>
+                <g id="编组-2" transform="translate(1.250000, 1.250000)" fill="#FFFFFF" fill-rule="nonzero">
+                    <rect id="矩形" x="0" y="13.75" width="17.5" height="2.5" rx="1.25"></rect>
+                    <rect id="矩形备份" transform="translate(8.750000, 6.250000) rotate(90.000000) translate(-8.750000, -6.250000) " x="2.5" y="5" width="12.5" height="2.5" rx="1.25"></rect>
+                    <rect id="矩形备份-2" transform="translate(5.821067, 8.321068) rotate(45.000000) translate(-5.821067, -8.321068) " x="0.82106719" y="7.07106781" width="10" height="2.5" rx="1.25"></rect>
+                    <rect id="矩形备份-3" transform="translate(11.919417, 8.321068) scale(-1, 1) rotate(45.000000) translate(-11.919417, -8.321068) " x="6.91941739" y="7.07106781" width="10" height="2.5" rx="1.25"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

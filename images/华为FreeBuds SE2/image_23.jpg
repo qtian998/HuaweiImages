@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1919" height="1079" viewBox="0 0 1919 1079">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="矩形_1" data-name="矩形 1" width="1919" height="1079" transform="translate(0.5 0.5)" fill="none" stroke="#979797" stroke-width="1"/>
+    </clipPath>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.576" gradientTransform="translate(0 0.006) scale(1 0.988)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#cae1ed"/>
+      <stop offset="0.346" stop-color="#d1e5f0" stop-opacity="0.859"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="渐变背景" transform="translate(-0.5 -0.5)">
+    <g id="蒙版组_1" data-name="蒙版组 1" clip-path="url(#clip-path)">
+      <circle id="椭圆形" cx="605.164" cy="605.164" r="605.164" transform="translate(942.186 96.208)" opacity="0.3" fill="url(#radial-gradient)"/>
+      <circle id="椭圆形备份-2" cx="367.167" cy="367.167" r="367.167" transform="translate(97.13 -27.146)" opacity="0.3" fill="url(#radial-gradient)"/>
+      <circle id="椭圆形备份-3" cx="532.734" cy="532.734" r="532.734" transform="translate(-436 186.574)" opacity="0.6" fill="url(#radial-gradient)"/>
+      <circle id="椭圆形备份" cx="604.599" cy="604.599" r="604.599" transform="translate(1218.801 -304.035)" opacity="0.6" fill="url(#radial-gradient)"/>
+    </g>
+  </g>
+</svg>
